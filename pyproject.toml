@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vcs-drift"
+version = "0.1.0"
+description = "Mercurial (hg) & Git Dual-VCS Mirror Drift Auditor, Revset Secret Scanner & Migration Guard"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+vcs-drift = "vcs_drift.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
